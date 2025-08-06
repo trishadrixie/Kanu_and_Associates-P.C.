@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanu & Associates, P.C. - Phoenix Immigration Lawyers | Expert Legal Services</title>
+    <meta name="description" content="Phoenix immigration lawyers with 20+ years experience. First-generation immigrant attorney Solomon Kanu fights for your American Dream. Free consultation available.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Kanu & Associates, P.C.</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="tel:+16024571830" class="nav-cta">Call Now</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>20+ Years Fighting For Immigrants</span>
+                </div>
+                <h1 class="hero-title">Phoenix Immigration Lawyers Who Fight For Your <span class="accent">American Dream</span></h1>
+                <p class="hero-subtitle">Led by first-generation immigrant attorney Solomon Kanu, we understand your journey because we've lived it. Get expert legal representation you can trust.</p>
+                <div class="hero-cta">
+                    <a href="tel:+16024571830" class="cta-primary">
+                        <i class="fas fa-phone"></i>
+                        Call (602) 457-1830
+                    </a>
+                    <button class="cta-secondary" onclick="openConsultationForm()">
+                        <i class="fas fa-calendar"></i>
+                        Free Consultation
+                    </button>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <i class="fas fa-users"></i>
+                        <span>1000+ Cases Won</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-star"></i>
+                        <span>5-Star Reviews</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="card-content">
+                        <h3>Start Your Legal Journey Today</h3>
+                        <p>Schedule your free consultation and take the first step toward securing your future in America.</p>
+                        <div class="consultation-form">
+                            <input type="text" placeholder="Your Name" id="hero-name">
+                            <input type="tel" placeholder="Phone Number" id="hero-phone">
+                            <select id="hero-service">
+                                <option value="">Select Service</option>
+                                <option value="immigration">Immigration Law</option>
+                                <option value="criminal">Criminal Defense</option>
+                                <option value="real-estate">Real Estate</option>
+                                <option value="estate-planning">Estate Planning</option>
+                            </select>
+                            <button onclick="submitHeroForm()" class="form-submit">Get Free Consultation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Expert Legal Services in Phoenix</h2>
+                <p>Comprehensive legal solutions tailored to your unique needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Immigration Law</h3>
+                    <p>Complete immigration services including family petitions, citizenship, deportation defense, and business immigration.</p>
+                    <ul class="service-list">
+                        <li>Family-Based Immigration</li>
+                        <li>Citizenship & Naturalization</li>
+                        <li>Deportation Defense</li>
+                        <li>Business Immigration</li>
+                        <li>Asylum & Refugee Cases</li>
+                    </ul>
+                    <a href="tel:+16024571830" class="service-cta">Get Help Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Criminal Defense</h3>
+                    <p>Aggressive defense for all criminal charges with personalized attention to your case.</p>
+                    <ul class="service-list">
+                        <li>DUI Defense</li>
+                        <li>Drug Crimes</li>
+                        <li>Assault & Battery</li>
+                        <li>White Collar Crimes</li>
+                    </ul>
+                    <a href="tel:+16024571830" class="service-cta">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Real Estate Law</h3>
+                    <p>Complete real estate legal services for buyers, sellers, and investors.</p>
+                    <ul class="service-list">
+                        <li>Purchase & Sale Agreements</li>
+                        <li>Title Disputes</li>
+                        <li>Commercial Transactions</li>
+                        <li>Property Disputes</li>
+                    </ul>
+                    <a href="tel:+16024571830" class="service-cta">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Estate Planning</h3>
+                    <p>Protect your family's future with comprehensive estate planning services.</p>
+                    <ul class="service-list">
+                        <li>Wills & Trusts</li>
+                        <li>Power of Attorney</li>
+                        <li>Probate Administration</li>
+                        <li>Estate Tax Planning</li>
+                    </ul>
+                    <a href="tel:+16024571830" class="service-cta">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-header">
+                        <h2>Your Immigrant Success Story Starts Here</h2>
+                        <p>Attorney Solomon Kanu understands your journey because he's lived it</p>
+                    </div>
+                    <div class="about-story">
+                        <p>As a first-generation immigrant from Nigeria, Attorney Solomon Kanu brings more than legal expertise to your case—he brings personal understanding of the challenges you face.</p>
+                        <p>With over 20 years of experience in Arizona courts, Solomon has successfully helped thousands of immigrants achieve their American dreams while building a reputation as one of Phoenix's most trusted legal advocates.</p>
+                    </div>
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>Arizona State University College of Law</p>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-balance-scale"></i>
+                            <div>
+                                <h4>Bar Admission</h4>
+                                <p>Arizona State Bar since 2003</p>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Recognition</h4>
+                                <p>Top Immigration Attorney - Phoenix Magazine</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="why-choose">
+                        <h3>Why Choose Kanu & Associates?</h3>
+                        <div class="reasons">
+                            <div class="reason">
+                                <i class="fas fa-heart"></i>
+                                <span>Personal experience as an immigrant</span>
+                            </div>
+                            <div class="reason">
+                                <i class="fas fa-clock"></i>
+                                <span>20+ years of Arizona legal experience</span>
+                            </div>
+                            <div class="reason">
+                                <i class="fas fa-handshake"></i>
+                                <span>Personalized attention to every case</span>
+                            </div>
+                            <div class="reason">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>Direct access to your attorney</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-tie"></i>
+                        <p>Attorney Solomon Kanu</p>
+                    </div>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Cases Won</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <p>Real stories from real clients who achieved their American dreams</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Solomon helped me navigate the complex immigration process with compassion and expertise. His personal experience as an immigrant made all the difference."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M.R.</div>
+                        <div class="author-info">
+                            <h4>Maria Rodriguez</h4>
+                            <span>Family Immigration Case</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Professional, knowledgeable, and always available when I had questions. Kanu & Associates got my citizenship approved faster than expected."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J.C.</div>
+                        <div class="author-info">
+                            <h4>James Chen</h4>
+                            <span>Naturalization Case</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"When facing deportation, Solomon fought tirelessly for my family. His dedication and expertise saved our American dream."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A.P.</div>
+                        <div class="author-info">
+                            <h4>Ahmed Patel</h4>
+                            <span>Deportation Defense</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Start Your Legal Journey?</h2>
+                    <p>Don't wait - immigration law changes frequently. Contact us today for your free consultation and take the first step toward securing your future in America.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Call Us Now</h3>
+                                <p><a href="tel:+16024571830">(602) 457-1830</a></p>
+                                <span>Available 24/7 for emergencies</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Email Us</h3>
+                                <p><a href="mailto:info@kanulaw.com">info@kanulaw.com</a></p>
+                                <span>We respond within 2 hours</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Visit Our Office</h3>
+                                <p>1850 N Central Ave, Suite 1450<br>Phoenix, AZ 85004</p>
+                                <span>Free parking available</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="office-hours">
+                        <h3>Office Hours</h3>
+                        <div class="hours">
+                            <div class="hour">
+                                <span>Monday - Friday:</span>
+                                <span>8:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="hour">
+                                <span>Saturday:</span>
+                                <span>9:00 AM - 2:00 PM</span>
+                            </div>
+                            <div class="hour">
+                                <span>Sunday:</span>
+                                <span>By Appointment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <h3>Get Your Free Consultation</h3>
+                        <p>Fill out the form below and we'll contact you within 24 hours</p>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Legal Service Needed *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="immigration">Immigration Law</option>
+                                <option value="criminal">Criminal Defense</option>
+                                <option value="real-estate">Real Estate Law</option>
+                                <option value="estate-planning">Estate Planning</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell us about your case *</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Please provide details about your legal situation..." required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <span class="checkmark"></span>
+                                I agree to receive communications from Kanu & Associates, P.C. and understand that my information will be kept confidential.
+                            </label>
+                        </div>
+                        <button type="submit" class="form-submit">Get Free Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kanu & Associates, P.C.</h3>
+                    <p>Your trusted legal advocates in Phoenix, Arizona. Fighting for justice and protecting your rights for over 20 years.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Practice Areas</h4>
+                    <ul>
+                        <li><a href="#services">Immigration Law</a></li>
+                        <li><a href="#services">Criminal Defense</a></li>
+                        <li><a href="#services">Real Estate Law</a></li>
+                        <li><a href="#services">Estate Planning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+16024571830">(602) 457-1830</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@kanulaw.com">info@kanulaw.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>1850 N Central Ave, Suite 1450<br>Phoenix, AZ 85004</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Office Hours</h4>
+                    <div class="hours-list">
+                        <div>Mon-Fri: 8:00 AM - 6:00 PM</div>
+                        <div>Saturday: 9:00 AM - 2:00 PM</div>
+                        <div>Sunday: By Appointment</div>
+                    </div>
+                    <div class="emergency-note">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>24/7 Emergency Support Available</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 Kanu & Associates, P.C. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#privacy">Privacy Policy</a>
+                        <a href="#terms">Terms of Service</a>
+                        <a href="#disclaimer">Legal Disclaimer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Consultation Modal -->
+    <div id="consultation-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Schedule Your Free Consultation</h3>
+                <span class="close" onclick="closeConsultationForm()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Ready to take the next step? Our team will contact you within 24 hours to schedule your free consultation.</p>
+                <form class="modal-form" id="modal-form">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="immigration">Immigration Law</option>
+                        <option value="criminal">Criminal Defense</option>
+                        <option value="real-estate">Real Estate</option>
+                        <option value="estate-planning">Estate Planning</option>
+                    </select>
+                    <textarea placeholder="Brief description of your case" rows="3"></textarea>
+                    <button type="submit">Schedule Consultation</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
